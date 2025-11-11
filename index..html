@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Carros Antigos</title>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #f0f0f0;
+    }
+
+    header {
+      background: #222;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #f4b400;
+    }
+
+    header h1 {
+      color: #f4b400;
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #f0f0f0;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f4b400;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+      padding: 20px;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card h2 {
+      color: #f4b400;
+      margin-top: 0;
+    }
+
+    .card p {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      border-top: 2px solid #f4b400;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #f4b400;
+      color: #000;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #ffcc33;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Carros Antigos - Meu Portfólio</h1>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Galeria</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h2>Chevrolet Bel Air 1957</h2>
+      <p>Um dos ícones dos anos 50, famoso pelo design elegante e cromados marcantes.</p>
+    </div>
+
+    <div class="card">
+      <h2>Ford Mustang 1965</h2>
+      <p>O clássico americano que marcou gerações e deu início à era dos “muscle cars”.</p>
+    </div>
+
+    <div class="card">
+      <h2>Volkswagen Fusca 1968</h2>
+      <p>Um carro lendário, símbolo de simplicidade e durabilidade em todo o mundo.</p>
+    </div>
+
+    <button class="btn" onclick="mostrarMensagem()">Ver Mensagem</button>
+  </div>
+
+  <footer>
+    © 2025 - Portfólio  | Feito com por keven oliveira
+  </footer>
+
+  <script>
+    function mostrarMensagem() {
+      alert("Obrigado por visitar meu portfólio de carros antigos!");
+    }
+  </script>
+</body>
+</html>
